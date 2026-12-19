@@ -1,0 +1,70 @@
+{
+  "formatVersion": 1,
+  "generatedAt": "2026-12-19T20:31:00.048Z",
+  "sde": {
+    "buildNumber": 3857798,
+    "releaseDate": "2026-12-17T11:18:34Z"
+  },
+  "files": {
+    "sde": {
+      "path": "sde.09e33999.json",
+      "sha256": "09e3399937ca5ec30b5ea33f1cf4c33f4d622686180e827e3e32066c04fdea9b",
+      "bytes": 2401600,
+      "asOf": "2026-12-17T11:18:34Z"
+    },
+    "rigs": {
+      "path": "rigs.931b26f5.json",
+      "sha256": "931b26f5405e55ad3decd7f026447d0f0a98586f5945ed48e6a9acbff750a265",
+      "bytes": 52923,
+      "asOf": "2026-12-17T11:18:34Z"
+    },
+    "books": {
+      "path": "books.23b7934a.json",
+      "sha256": "23b7934a6bd4a6964e3332d8380f28fcaaee650e455e0a4da70e90567786c74b",
+      "bytes": 959664,
+      "asOf": "2026-12-19T20:30:45.670Z"
+    },
+    "npcBlueprints": {
+      "path": "npcBlueprints.59f4d441.json",
+      "sha256": "59f4d441564dda130d67bba2bf9bd0c13faf90833af6642d83ee425bbd9e1000",
+      "bytes": 1576115,
+      "asOf": "2026-12-13T03:13:44.114Z"
+    },
+    "publicStructures": {
+      "path": "publicStructures.1d4349d3.json",
+      "sha256": "1d4349d39ee3034292bea7c1efdd79ed99a8f7561c2056ef602d5ae8cdb6941e",
+      "bytes": 108927,
+      "asOf": "2026-12-19T20:31:00.000Z"
+    },
+    "plex": {
+      "path": "plex.f9b6edbf.json",
+      "sha256": "f9b6edbf7fb9c24e9420ab7666973e574eab46c3b2a022864268e95621fcdc40",
+      "bytes": 72,
+      "asOf": "2026-12-19T20:31:00.649Z"
+    },
+    "adjustedPrices": {
+      "path": "adjustedPrices.32fe70c7.json",
+      "sha256": "32fe70c73fdd1de17234e76db1da4828593e46f66dd1481908a254b13b026554",
+      "bytes": 9422,
+      "asOf": "2026-12-19T20:31:00.779Z"
+    },
+    "indices": {
+      "path": "indices.1c351fdb.json",
+      "sha256": "1c351fdbecb430213943a16f46903fa6e51ee06b8b611cf811f7d2de3e8c3ff3",
+      "bytes": 290162,
+      "asOf": "2026-12-19T20:31:01.162Z"
+    },
+    "indexHistory": {
+      "path": "indexHistory.d860a018.json",
+      "sha256": "d860a018d98f774faa93c5d7bda2d9808631838a19e0baafee5c1d00e9e918ce",
+      "bytes": 258974,
+      "asOf": "2026-12-19T20:31:01.162Z"
+    },
+    "volumes": {
+      "path": "volumes.d51355f2.json",
+      "sha256": "d51355f2aadb4514288b6e134d2eb7230660f4f603cd591a63248ba920130c30",
+      "bytes": 552408,
+      "asOf": "2026-12-16T23:59:59Z"
+    }
+  }
+}
